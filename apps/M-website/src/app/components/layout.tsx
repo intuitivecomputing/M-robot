@@ -1,3 +1,6 @@
+// Shared with the Lantern site (intuitivecomputing/Lantern-robot, src/app/components/layout.tsx).
+// Change both together until the collective's components live in one shared package.
+
 import type { ReactNode } from "react";
 
 /** Page-width container shared by every page. */

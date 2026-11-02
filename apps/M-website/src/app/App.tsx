@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { BillOfMaterialPage } from "./components/BillOfMaterialPage";
 import { BuildGuidePage } from "./components/BuildGuidePage";
+import { CollectiveBar } from "./components/CollectiveBar";
 import { HomePage } from "./components/HomePage";
 import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
@@ -50,6 +51,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-chrome font-serif text-ink">
+      <CollectiveBar />
       <SiteHeader activePage={activePage} onPageChange={handlePageChange} />
       {activePage === "home" ? (
         <HomePage onPageChange={handlePageChange} />
